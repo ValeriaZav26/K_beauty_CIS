@@ -52,6 +52,19 @@ w['term'] = [normalize_term(t, gr) for t, gr in zip(w['query'], w['group'])]
 w = w[~w['term'].isin(DROP_TERMS)]
 w = w.groupby(['geo', 'group', 'term', 'month'], as_index=False)['queries_per_month'].sum()
 parts.append(w.rename(columns={'queries_per_month': 'value'}).assign(source='wordstat', export_id='ws'))
+# 09: Вордстат, Беларусь и Казахстан (досбор 16.9) — те же 59 запросов, абсолютные числа.
+# export_id = 'ws_cis', чтобы старые фильтры export_id == 'ws' (= Россия) не изменились.
+try:
+    w9 = pd.read_csv(raw_path('09_wordstat_cis_monthly.csv'), encoding='utf-8-sig')
+except FileNotFoundError:
+    w9 = None
+if w9 is not None:
+    w9 = w9[(w9['month'] >= SEARCH_START) & (w9['month'] <= LAST_MONTH)]
+    w9['group'] = w9['group'].map(GROUP_EN)
+    w9['term'] = [normalize_term(t, gr) for t, gr in zip(w9['query'], w9['group'])]
+    w9 = w9[~w9['term'].isin(DROP_TERMS)]
+    w9 = w9.groupby(['geo', 'group', 'term', 'month'], as_index=False)['queries_per_month'].sum()
+    parts.append(w9.rename(columns={'queries_per_month': 'value'}).assign(source='wordstat', export_id='ws_cis'))
 
 cols = ['source', 'export_id', 'geo', 'term', 'group', 'month', 'value']
 search = pd.concat([p[cols] for p in parts], ignore_index=True)
@@ -82,11 +95,26 @@ if naver is not None:
         t = normalize_term(t, 'ingredient')
         EN.setdefault(t, en); KO.setdefault(t, ko)
 
+# 11 + 12: те же позиции слов в выгрузках W4…W8 (мир), K5…K9 (Корея), KZ_R1…R5 (СНГ, по-русски) → term_en / term_ko
+try:
+    t11 = pd.read_csv(raw_path('11_trends_world_korea_ingredients_monthly.csv'), encoding='utf-8-sig')
+    t12 = pd.read_csv(raw_path('12_trends_cis_ingredients_monthly.csv'), encoding='utf-8-sig')
+    pos = lambda d, q: d[d.query_id == q].drop_duplicates('term_index').set_index('term_index')['term']
+    for n in range(1, 6):
+        ru_, en_, ko_ = pos(t12, f'KZ_R{n}'), pos(t11, f'W{n + 3}'), pos(t11, f'K{n + 4}')
+        for j in ru_.index:
+            if j == 4:      # пятое слово — якорь «ретинол»
+                continue
+            t = normalize_term(ru_[j], 'ingredient')
+            EN.setdefault(t, en_[j]); KO.setdefault(t, ko_[j])
+except FileNotFoundError:
+    pass
+
 rows = []
 w_raw = pd.read_csv(raw_path('05_wordstat_ru_monthly.csv'), encoding='utf-8-sig')[['query', 'group']].drop_duplicates()
 for q, gr in w_raw.itertuples(index=False):
     gr = GROUP_EN[gr]
-    rows.append((q, normalize_term(q, gr), gr, 'wordstat'))
+    rows.append((q, normalize_term(q, gr), gr, 'wordstat' if w9 is None else 'wordstat RU, BY, KZ'))
 rows += [('корейская косметика', 'корейская косметика', 'general', 'trends'),
          ('k_brands', 'k_brands', 'brand', 'trends')]
 rows += [(t, t, 'brand', 'trends') for t in ['anua', 'beauty of joseon', 'cosrx', 'round lab']]
@@ -125,13 +153,13 @@ def pick(df, **kw_):
 
 # поиск по стране: «корейская косметика» и бренды (без Medicube — основной)
 gen = pd.concat([pick(search, source='trends', export_id='T01'),
-                 pick(search, source='wordstat', term='корейская косметика')]).rename(columns={'value': 'search_general'})
+                 pick(search, source='wordstat', geo='RU', term='корейская косметика')]).rename(columns={'value': 'search_general'})
 br_wo = pd.concat([pick(search, export_id='without_medicube'),
-                   search[(search.source == 'wordstat') & (search.group == 'brand') & (search.term != 'medicube')]
+                   search[(search.source == 'wordstat') & (search.geo == 'RU') & (search.group == 'brand') & (search.term != 'medicube')]
                    .groupby(['geo', 'month'], as_index=False)['value'].sum().rename(columns={'geo': 'iso2'})]
                   ).rename(columns={'value': 'search_brands'})
 br_w = pd.concat([pick(search, export_id='with_medicube'),
-                  search[(search.source == 'wordstat') & (search.group == 'brand')]
+                  search[(search.source == 'wordstat') & (search.geo == 'RU') & (search.group == 'brand')]
                   .groupby(['geo', 'month'], as_index=False)['value'].sum().rename(columns={'geo': 'iso2'})]
                  ).rename(columns={'value': 'search_brands_medicube'})
 panel = cu.merge(gen, on=['iso2', 'month'], how='left').merge(br_wo, on=['iso2', 'month'], how='left') \
