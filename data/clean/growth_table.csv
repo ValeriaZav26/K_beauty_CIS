@@ -19,6 +19,114 @@ trends,UZ,ingredient,азелаиновая кислота,,13.3333,0.805,False,
 trends,UZ,ingredient,ниацинамид,,-0.0833,0.366,True,333,94.9131,0.0,0.216,0.9732,niacinamide,0
 trends,UZ,ingredient,ретинол,3.2957,0.1009,0.122,True,799,59.9153,0.0,12.1512,0.0136,retinol,0
 trends,UZ,ingredient,центелла,,-0.5172,0.841,False,97,,,,,centella,0
+wordstat,BY,brand,anua,40.3171,0.7859,0.0,True,5082,144.6648,0.0,71.7154,0.0,anua,1
+wordstat,BY,brand,beauty of joseon,17.2083,0.1333,0.037,True,3059,106.9589,0.0,6.2012,0.3389,beauty of joseon,1
+wordstat,BY,brand,cosrx,-0.2224,-0.122,0.0,True,3251,-3.5087,0.0098,-12.8136,0.0,cosrx,1
+wordstat,BY,brand,dr jart,-0.5532,-0.4159,0.0,True,2246,-17.3374,0.0,-41.7504,0.0,dr jart,1
+wordstat,BY,brand,innisfree,-0.2459,-0.2167,0.0,True,1392,-11.5469,0.0,-21.5081,0.0002,innisfree,1
+wordstat,BY,brand,laneige,-0.066,-0.2321,0.0,True,1840,-3.3524,0.0271,-23.6682,0.0,laneige,1
+wordstat,BY,brand,manyo,0.6479,-0.5598,0.0,True,2897,12.171,0.0725,-52.9131,0.0,manyo,1
+wordstat,BY,brand,medicube,231.5,2.8402,0.354,True,5580,233.5006,0.0,334.1821,0.0,medicube,1
+wordstat,BY,brand,missha,-0.3427,-0.1334,0.0,True,11435,-10.7316,0.0,-13.1513,0.0,missha,1
+wordstat,BY,brand,numbuzin,,1.7183,0.39,True,713,139.4018,0.0,242.2529,0.0,numbuzin,1
+wordstat,BY,brand,round lab,74.5426,-0.0702,0.012,True,9745,155.6646,0.0,-4.1064,0.1656,round lab,1
+wordstat,BY,brand,skin1004,36.3011,0.5705,0.122,True,3469,159.0853,0.0,49.1814,0.0,skin1004,1
+wordstat,BY,brand,some by mi,-0.5198,-0.274,0.0,True,945,-14.3626,0.0,-30.6887,0.0,some by mi,1
+wordstat,BY,brand,tirtir,203.75,-0.2298,0.415,True,819,120.1457,0.0,-10.9054,0.3677,tirtir,1
+wordstat,BY,brand,torriden,39.0,0.0191,0.366,True,680,126.3188,0.0,1.4976,0.8616,torriden,1
+wordstat,BY,category,bb крем,-0.2347,-0.1847,0.0,True,10911,-7.8319,0.0,-18.0683,0.0084,,0
+wordstat,BY,category,гидрофильное масло,-0.2391,-0.4075,0.0,True,19314,-6.3764,0.0729,-39.9999,0.0,,0
+wordstat,BY,category,крем для лица,-0.0568,-0.1274,0.0,True,211415,-0.5138,0.7369,-11.9552,0.0,,0
+wordstat,BY,category,кушон,0.4659,-0.4788,0.0,True,20491,1.1155,0.8433,-47.1045,0.0,,0
+wordstat,BY,category,патчи для глаз,-0.474,-0.218,0.0,True,16760,-15.254,0.0,-19.9906,0.0,,0
+wordstat,BY,category,пенка для умывания,-0.1044,-0.2244,0.0,True,31648,-3.16,0.0583,-20.4971,0.0,,0
+wordstat,BY,category,пэды для лица,4.25,0.5944,0.0,True,1554,60.0783,0.0,27.042,0.1309,,0
+wordstat,BY,category,солнцезащитный крем,0.0623,-0.1767,0.0,True,34905,7.0278,0.034,-17.9055,0.0,,0
+wordstat,BY,category,сыворотка для лица,0.0607,-0.1747,0.0,True,63871,2.7812,0.1368,-16.6601,0.0,,0
+wordstat,BY,category,тинт для губ,0.5702,-0.3574,0.0,True,13518,9.3898,0.0171,-34.532,0.0,,0
+wordstat,BY,category,тканевая маска,-0.3439,-0.3927,0.0,True,16145,-14.3104,0.0,-36.5256,0.0,,0
+wordstat,BY,category,тонер для лица,0.2155,0.1751,0.0,True,9459,7.866,0.0,21.1335,0.0007,,0
+wordstat,BY,category,эссенция для лица,-0.3707,-0.2987,0.0,True,1922,-11.2611,0.0,-27.9393,0.0,,0
+wordstat,BY,general,корейская косметика,-0.5292,-0.248,0.0,True,35528,-17.5102,0.0,-20.5319,0.0,korean cosmetics,1
+wordstat,BY,ingredient,pdrn,12.6384,4.2165,0.0,True,7392,100.0212,0.0,484.6943,0.0,pdrn,0
+wordstat,BY,ingredient,азелаиновая кислота,2.6334,0.3096,0.0,True,2983,38.1904,0.0,29.2353,0.0,azelaic acid,0
+wordstat,BY,ingredient,бакучиол,3.4485,-0.098,0.0,True,3412,54.4841,0.0,-6.6822,0.1101,bakuchiol,0
+wordstat,BY,ingredient,витамин с,0.3753,-0.1975,0.0,True,11425,9.657,0.0,-19.4043,0.0,vitamin C,0
+wordstat,BY,ingredient,галактомисис,-0.6576,-0.5691,0.0,True,329,-28.5358,0.0,-48.1348,0.0051,galactomyces,0
+wordstat,BY,ingredient,гиалуроновая кислота,-0.4602,-0.2316,0.0,True,6982,-11.8704,0.0,-21.9947,0.0,hyaluronic acid,0
+wordstat,BY,ingredient,женьшень,-0.2388,-0.3947,0.0,True,306,-6.9522,0.0018,-32.0616,0.0,ginseng,0
+wordstat,BY,ingredient,керамиды,-0.0556,-0.2751,0.0,True,2733,-4.1621,0.0069,-24.5873,0.0,ceramide,0
+wordstat,BY,ingredient,коллаген,-0.0664,-0.2862,0.0,True,7329,0.4052,0.8946,-26.4416,0.0,collagen,0
+wordstat,BY,ingredient,мадекассосид,-0.4558,1.0149,0.0,True,246,-15.2133,0.0,10.26,0.6486,,0
+wordstat,BY,ingredient,муцин улитки,-0.6778,-0.3932,0.0,True,3640,-23.7643,0.0,-38.8128,0.0,snail,0
+wordstat,BY,ingredient,ниацинамид,5.0762,-0.1929,0.0,True,46641,52.7845,0.0,-17.8262,0.0,niacinamide,0
+wordstat,BY,ingredient,пантенол,0.2813,-0.1574,0.0,True,2364,4.2958,0.0067,-12.8684,0.0,panthenol,0
+wordstat,BY,ingredient,пептиды,0.7743,0.0864,0.0,True,5378,18.6196,0.0,10.3741,0.0004,peptide,0
+wordstat,BY,ingredient,полынь,-0.2959,-0.4808,0.037,True,119,-5.0384,0.3137,-54.4954,0.0,mugwort,0
+wordstat,BY,ingredient,прополис,-0.3544,-0.5,0.0,True,184,-13.6997,0.0001,-50.9045,0.0,propolis,0
+wordstat,BY,ingredient,ретинол,2.0166,-0.0944,0.0,True,23919,32.1518,0.0,-11.5616,0.0,retinol,0
+wordstat,BY,ingredient,рис,-0.5328,-0.1354,0.0,True,342,-11.8447,0.0,-9.4778,0.0967,rice,0
+wordstat,BY,ingredient,салициловая кислота,1.5062,-0.0371,0.0,True,3248,20.6043,0.0,0.3946,0.9659,salicylic acid,0
+wordstat,BY,ingredient,спикулы,7.0302,0.2637,0.0,True,3188,53.6293,0.0,34.3824,0.0,spicule,0
+wordstat,BY,ingredient,транексамовая кислота,20.2,0.2957,0.232,True,424,83.4756,0.0,38.0627,0.0,tranexamic acid,0
+wordstat,BY,ingredient,хауттюйния,1.323,-0.3362,0.0,True,899,14.5233,0.0,-24.6499,0.0002,heartleaf,0
+wordstat,BY,ingredient,центелла,0.7577,-0.04,0.0,True,9678,16.6858,0.0,-2.0358,0.6429,centella,0
+wordstat,BY,ingredient,чайное дерево,-0.6958,-0.3145,0.0,True,498,-23.0825,0.0,-31.9062,0.0,tea tree,0
+wordstat,BY,ingredient,экзосомы,,0.5198,0.61,False,244,,,,,exosome,0
+wordstat,KZ,brand,anua,195.598,0.104,0.0,True,20053,213.8308,0.0,3.3053,0.6292,anua,1
+wordstat,KZ,brand,beauty of joseon,106.6197,-0.3094,0.061,True,7641,170.347,0.0,-28.881,0.0,beauty of joseon,1
+wordstat,KZ,brand,cosrx,0.6011,-0.4235,0.0,True,9482,4.6668,0.143,-41.6522,0.0007,cosrx,1
+wordstat,KZ,brand,dr jart,-0.5023,-0.6627,0.0,True,6071,-21.2644,0.0,-66.6817,0.0,dr jart,1
+wordstat,KZ,brand,innisfree,0.6369,-0.5654,0.0,True,2380,-0.7329,0.837,-54.9261,0.0,innisfree,1
+wordstat,KZ,brand,laneige,0.2607,-0.4978,0.0,True,2887,-2.2886,0.3993,-47.5374,0.0,laneige,1
+wordstat,KZ,brand,manyo,3.8102,-0.656,0.0,True,9072,32.2956,0.0002,-64.4445,0.0,manyo,1
+wordstat,KZ,brand,medicube,822.9286,0.3984,0.415,True,11535,287.2384,0.0,65.7746,0.002,medicube,1
+wordstat,KZ,brand,missha,-0.1461,-0.5917,0.0,True,5299,-10.8268,0.0009,-56.4009,0.0,missha,1
+wordstat,KZ,brand,numbuzin,,0.1297,0.415,True,1171,165.9696,0.0,19.6422,0.0117,numbuzin,1
+wordstat,KZ,brand,round lab,432.5507,-0.5058,0.11,True,29915,241.9488,0.0,-47.0868,0.0,round lab,1
+wordstat,KZ,brand,skin1004,214.1,0.1096,0.244,True,10755,249.207,0.0,11.2721,0.0033,skin1004,1
+wordstat,KZ,brand,some by mi,-0.3355,-0.663,0.0,True,2573,-18.8476,0.0,-63.8519,0.0,some by mi,1
+wordstat,KZ,brand,tirtir,138.0,-0.3489,0.402,True,1390,149.6576,0.0,-30.9416,0.0005,tirtir,1
+wordstat,KZ,brand,torriden,773.8,-0.2452,0.39,True,3874,225.1001,0.0,-21.621,0.0,torriden,1
+wordstat,KZ,category,bb крем,1.0545,-0.5218,0.0,True,9319,5.694,0.0882,-50.7613,0.0,,0
+wordstat,KZ,category,гидрофильное масло,1.2887,-0.6549,0.0,True,19115,10.2344,0.087,-64.0897,0.0,,0
+wordstat,KZ,category,крем для лица,0.3918,-0.4,0.0,True,90440,2.5099,0.2784,-38.449,0.0,,0
+wordstat,KZ,category,кушон,1.5815,-0.5685,0.0,True,30963,13.412,0.0141,-57.3713,0.0,,0
+wordstat,KZ,category,патчи для глаз,-0.1767,-0.4576,0.0,True,6785,-9.9059,0.0,-44.3477,0.0,,0
+wordstat,KZ,category,пенка для умывания,0.1506,-0.5004,0.0,True,15368,-3.1224,0.2784,-47.9344,0.0,,0
+wordstat,KZ,category,пэды для лица,9.2937,-0.5876,0.0,True,1472,57.9363,0.0,-53.5596,0.0,,0
+wordstat,KZ,category,солнцезащитный крем,0.3033,-0.4434,0.0,True,14532,2.447,0.455,-42.1818,0.0,,0
+wordstat,KZ,category,сыворотка для лица,0.8965,-0.4957,0.0,True,27754,7.7873,0.0174,-47.4488,0.0,,0
+wordstat,KZ,category,тинт для губ,1.3636,-0.5061,0.0,True,5675,11.6865,0.0009,-44.6874,0.0,,0
+wordstat,KZ,category,тканевая маска,-0.0469,-0.5957,0.0,True,15350,-10.4303,0.0004,-57.7351,0.0,,0
+wordstat,KZ,category,тонер для лица,1.016,-0.5578,0.0,True,7552,7.2697,0.0653,-52.6104,0.0,,0
+wordstat,KZ,category,эссенция для лица,1.0,-0.5801,0.0,True,1780,5.443,0.1907,-56.4658,0.0,,0
+wordstat,KZ,general,корейская косметика,-0.439,-0.5226,0.0,True,23725,-18.1606,0.0,-50.1305,0.0,korean cosmetics,1
+wordstat,KZ,ingredient,pdrn,12.8899,1.5434,0.0,True,11223,81.8195,0.0,203.1323,0.0,pdrn,0
+wordstat,KZ,ingredient,азелаиновая кислота,3.8549,0.0585,0.0,True,937,42.5295,0.0,2.743,0.6378,azelaic acid,0
+wordstat,KZ,ingredient,бакучиол,8.6556,-0.3423,0.012,True,1458,64.7569,0.0,-35.7169,0.0,bakuchiol,0
+wordstat,KZ,ingredient,витамин с,1.1145,-0.5248,0.0,True,4895,10.2264,0.0074,-53.1766,0.0,vitamin C,0
+wordstat,KZ,ingredient,галактомисис,-0.2775,-0.6197,0.024,True,164,-17.7599,0.0002,-63.0379,0.0,galactomyces,0
+wordstat,KZ,ingredient,гиалуроновая кислота,-0.2733,-0.5048,0.0,True,2489,-12.1332,0.0,-44.693,0.0,hyaluronic acid,0
+wordstat,KZ,ingredient,женьшень,-0.0043,-0.5902,0.0,True,231,-9.1226,0.004,-57.3253,0.0,ginseng,0
+wordstat,KZ,ingredient,керамиды,0.0648,-0.4683,0.0,True,1200,-4.3926,0.1153,-44.7649,0.0,ceramide,0
+wordstat,KZ,ingredient,коллаген,0.3154,-0.536,0.0,True,4350,0.0473,0.9887,-51.8897,0.0,collagen,0
+wordstat,KZ,ingredient,мадекассосид,-0.6567,-0.6593,0.0,True,206,-24.6296,0.0,-55.9256,0.0,,0
+wordstat,KZ,ingredient,муцин улитки,-0.3004,-0.5659,0.0,True,1332,-14.8591,0.0,-57.4856,0.0,snail,0
+wordstat,KZ,ingredient,ниацинамид,9.3721,-0.431,0.0,True,37132,62.9681,0.0,-41.3417,0.0,niacinamide,0
+wordstat,KZ,ingredient,пантенол,1.2894,-0.3307,0.0,True,1962,14.0756,0.0,-27.8973,0.0,panthenol,0
+wordstat,KZ,ingredient,пептиды,0.2773,-0.1564,0.0,True,1253,6.1484,0.001,-15.7996,0.0,peptide,0
+wordstat,KZ,ingredient,полынь,0.4474,0.0,0.22,True,55,4.5949,0.3554,-32.9572,0.0473,mugwort,0
+wordstat,KZ,ingredient,прополис,-0.4532,-0.6,0.061,True,76,-13.6419,0.0114,-48.6665,0.0001,propolis,0
+wordstat,KZ,ingredient,ретинол,3.8975,-0.3669,0.0,True,8556,36.6006,0.0,-36.8246,0.0,retinol,0
+wordstat,KZ,ingredient,рис,0.5261,-0.5727,0.0,True,847,3.4346,0.4363,-58.4828,0.0,rice,0
+wordstat,KZ,ingredient,салициловая кислота,3.1037,-0.2556,0.0,True,2413,26.1453,0.0,-28.2896,0.0002,salicylic acid,0
+wordstat,KZ,ingredient,спикулы,4.1067,-0.3214,0.0,True,1532,38.3793,0.0,-29.8778,0.0,spicule,0
+wordstat,KZ,ingredient,транексамовая кислота,21.875,0.2903,0.439,True,183,71.1663,0.0,35.2788,0.0563,tranexamic acid,0
+wordstat,KZ,ingredient,хауттюйния,2.5412,-0.4549,0.037,True,301,23.2253,0.0,-39.5104,0.0,heartleaf,0
+wordstat,KZ,ingredient,центелла,3.8228,-0.3525,0.0,True,11647,37.6667,0.0,-34.1202,0.0,centella,0
+wordstat,KZ,ingredient,чайное дерево,-0.4183,-0.6331,0.0,True,299,-18.6551,0.0,-60.0985,0.0,tea tree,0
+wordstat,KZ,ingredient,экзосомы,,-0.2697,0.622,False,105,,,,,exosome,0
 wordstat,RU,brand,anua,37.401,1.2274,0.0,True,232403,141.1703,0.0,102.0047,0.0,anua,1
 wordstat,RU,brand,beauty of joseon,16.6063,0.4636,0.0,True,85954,97.908,0.0,51.6847,0.0,beauty of joseon,1
 wordstat,RU,brand,cosrx,-0.1543,-0.0053,0.0,True,117133,-2.9174,0.0057,0.6735,0.8897,cosrx,1
