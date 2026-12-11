@@ -1,0 +1,19 @@
+geo,term,term_en,group,stage_now,p_grow_12m
+BY,корейская косметика,korean cosmetics,general,fading,0.003
+KG,корейская косметика,korean cosmetics,general,,
+KZ,корейская косметика,korean cosmetics,general,fading,0.064
+RU,bb крем,bb cream,category,growing,0.344
+RU,гидрофильное масло,cleansing oil,category,stable,0.003
+RU,корейская косметика,korean cosmetics,general,stable,0.003
+RU,крем для лица,face cream,category,stable,0.278
+RU,кушон,cushion,category,stable,0.015
+RU,патчи для глаз,eye patches,category,fading,0.124
+RU,пенка для умывания,cleansing foam,category,growing,0.533
+RU,пэды для лица,toner pads,category,growing,0.679
+RU,солнцезащитный крем,sunscreen,category,growing,0.319
+RU,сыворотка для лица,face serum,category,growing,0.326
+RU,тинт для губ,lip tint,category,at peak,0.326
+RU,тканевая маска,sheet mask,category,fading,0.003
+RU,тонер для лица,toner,category,growing,0.792
+RU,эссенция для лица,essence,category,fading,0.2
+UZ,корейская косметика,korean cosmetics,general,,

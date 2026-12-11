@@ -1,0 +1,212 @@
+geo,term,group,peak_month,peak_year,m_to_peak,m_to_half,now_vs_peak,peak_at_edge
+BY,anua,brand,2026-06,2026,31.0,,0.8770649250864387,False
+BY,azelaic acid,ingredient,2026-08,2026,53.0,,0.94750656167979,False
+BY,bakuchiol,ingredient,2025-04,2025,33.0,,0.6812749003984063,False
+BY,bb cream,category,2019-04,2019,,28.0,0.44300106044538706,False
+BY,beauty of joseon,brand,2026-04,2026,6.0,4.0,0.2904211956521739,False
+BY,centella,ingredient,2025-02,2025,60.0,,0.8153075328265377,False
+BY,ceramides,ingredient,2023-02,2023,,6.0,0.4260424862313139,False
+BY,cleansing foam,category,2023-02,2023,,44.0,0.4777242624924744,False
+BY,cleansing oil,category,2024-04,2024,,5.0,0.18448084397556913,False
+BY,collagen,ingredient,2022-02,2022,40.0,29.0,0.40059347181008903,False
+BY,cosrx,brand,2021-02,2021,,58.0,0.49013417521704816,False
+BY,cushion,category,2022-04,2022,4.0,9.0,0.12228174392701813,False
+BY,dr jart,brand,2022-10,2022,49.0,11.0,0.13440860215053763,False
+BY,essence,category,2022-02,2022,38.0,16.0,0.20398009950248755,False
+BY,eye patches,category,2020-01,2020,,16.0,0.20288599201265917,False
+BY,face cream,category,2023-02,2023,,41.0,0.47988240500727064,False
+BY,face serum,category,2022-02,2022,42.0,,0.5731621171603007,False
+BY,galactomyces,ingredient,2020-04,2020,17.0,20.0,0.06014150943396226,False
+BY,ginseng,ingredient,2019-04,2019,,12.0,0.17592592592592593,False
+BY,heartleaf,ingredient,2024-07,2024,18.0,3.0,0.36807387862796836,False
+BY,hyaluronic acid,ingredient,2021-02,2021,,29.0,0.2866528354080221,False
+BY,innisfree,brand,2019-02,2019,,20.0,0.13463166807790009,False
+BY,korean cosmetics,general,2021-02,2021,,27.0,0.2161305470767786,False
+BY,laneige,brand,2023-02,2023,53.0,3.0,0.363905325443787,False
+BY,lip tint,category,2023-02,2023,29.0,30.0,0.4551666042680644,False
+BY,madecassoside,ingredient,2026-10,2026,3.0,,1.0,True
+BY,manyo,brand,2024-04,2024,33.0,14.0,0.17617783676177837,False
+BY,missha,brand,2019-02,2019,,52.0,0.346366569365494,False
+BY,mugwort,ingredient,2021-03,2021,13.0,5.0,0.31343283582089554,False
+BY,niacinamide,ingredient,2025-02,2025,30.0,,0.6678913382320196,False
+BY,panthenol,ingredient,2022-03,2022,,17.0,0.4544887780548629,False
+BY,pdrn,ingredient,2026-10,2026,13.0,,1.0,True
+BY,peptides,ingredient,2026-04,2026,67.0,,0.6500589622641509,False
+BY,propolis,ingredient,2024-02,2024,,7.0,0.27403846153846156,False
+BY,retinol,ingredient,2024-12,2024,29.0,6.0,0.6141100102494021,False
+BY,rice,ingredient,2021-03,2021,,25.0,0.4027777777777778,False
+BY,round lab,brand,2026-06,2026,31.0,,0.6278350515463917,False
+BY,salicylic acid,ingredient,2025-08,2025,61.0,,0.6392467789890982,False
+BY,sheet mask,category,2020-04,2020,16.0,2.0,0.13021195824106296,False
+BY,skin1004,brand,2026-05,2026,29.0,,0.5786423841059603,False
+BY,snail mucin,ingredient,2021-02,2021,,28.0,0.12237479806138933,False
+BY,some by mi,brand,2021-04,2021,23.0,27.0,0.253448275862069,False
+BY,spicules,ingredient,2025-10,2025,14.0,,0.7472677595628415,False
+BY,sunscreen,category,2023-05,2023,4.0,3.0,0.08622661697967014,False
+BY,tea tree,ingredient,2019-03,2019,,46.0,0.1592920353982301,False
+BY,toner,category,2025-12,2025,81.0,,0.9265120651833281,False
+BY,toner pads,category,2026-10,2026,4.0,,1.0,True
+BY,vitamin c,ingredient,2024-03,2024,56.0,,0.5232456140350877,False
+KZ,anua,brand,2026-06,2026,31.0,,0.8055638202915799,False
+KZ,azelaic acid,ingredient,2026-02,2026,47.0,,0.5963855421686747,False
+KZ,bakuchiol,ingredient,2025-02,2025,25.0,17.0,0.4242081447963801,False
+KZ,bb cream,category,2025-02,2025,,10.0,0.27938699898955877,False
+KZ,beauty of joseon,brand,2025-06,2025,28.0,3.0,0.17547169811320754,False
+KZ,centella,ingredient,2025-07,2025,36.0,13.0,0.36810344827586206,False
+KZ,ceramides,ingredient,2024-10,2024,75.0,18.0,0.3578680203045685,False
+KZ,cleansing foam,category,2025-02,2025,,11.0,0.3249393203883495,False
+KZ,cleansing oil,category,2024-02,2024,33.0,20.0,0.16389045736871824,False
+KZ,collagen,ingredient,2025-02,2025,,10.0,0.29742304939155334,False
+KZ,cosrx,brand,2025-07,2025,84.0,11.0,0.1973561430793157,False
+KZ,cushion,category,2024-02,2024,26.0,19.0,0.15481745813889652,False
+KZ,dr jart,brand,2021-02,2021,29.0,35.0,0.09179786693753174,False
+KZ,essence,category,2025-02,2025,41.0,7.0,0.2610619469026549,False
+KZ,eye patches,category,2021-02,2021,,15.0,0.22582253240279163,False
+KZ,face cream,category,2025-02,2025,,16.0,0.3784124840039812,False
+KZ,face serum,category,2025-02,2025,75.0,15.0,0.2912572009488309,False
+KZ,galactomyces,ingredient,2024-09,2024,73.0,6.0,0.11009174311926605,False
+KZ,ginseng,ingredient,2019-03,2019,,14.0,0.265625,False
+KZ,hyaluronic acid,ingredient,2019-02,2019,,15.0,0.16137184115523465,False
+KZ,innisfree,brand,2025-07,2025,30.0,3.0,0.16269368295589987,False
+KZ,korean cosmetics,general,2019-02,2019,,29.0,0.12826023816439153,False
+KZ,laneige,brand,2021-02,2021,,5.0,0.3593023255813953,False
+KZ,lip tint,category,2025-03,2025,82.0,12.0,0.3206106870229008,False
+KZ,madecassoside,ingredient,2022-08,2022,32.0,9.0,0.1238532110091743,False
+KZ,manyo,brand,2024-02,2024,18.0,21.0,0.14220901126408012,False
+KZ,missha,brand,2019-02,2019,,65.0,0.15847347994825356,False
+KZ,niacinamide,ingredient,2025-02,2025,25.0,16.0,0.28491057183642626,False
+KZ,panthenol,ingredient,2025-03,2025,74.0,15.0,0.5008223684210527,False
+KZ,pdrn,ingredient,2026-04,2026,13.0,,0.7608602150537634,False
+KZ,peptides,ingredient,2025-02,2025,76.0,,0.5653266331658292,False
+KZ,propolis,ingredient,2023-06,2023,44.0,11.0,0.21428571428571427,False
+KZ,retinol,ingredient,2024-12,2024,28.0,17.0,0.4070240295748614,False
+KZ,rice,ingredient,2024-09,2024,4.0,8.0,0.08969072164948454,False
+KZ,round lab,brand,2025-07,2025,28.0,3.0,0.25,False
+KZ,salicylic acid,ingredient,2025-08,2025,39.0,3.0,0.4626506024096385,False
+KZ,sheet mask,category,2020-02,2020,23.0,42.0,0.1591209517514871,False
+KZ,skin1004,brand,2026-05,2026,30.0,5.0,0.44592663172939495,False
+KZ,snail mucin,ingredient,2020-12,2020,,55.0,0.1936236391912908,False
+KZ,some by mi,brand,2021-03,2021,25.0,27.0,0.10230179028132992,False
+KZ,spicules,ingredient,2025-02,2025,7.0,19.0,0.5273972602739726,False
+KZ,sunscreen,category,2023-05,2023,4.0,3.0,0.09684887459807075,False
+KZ,tea tree,ingredient,2018-04,2018,,39.0,0.14540816326530615,False
+KZ,toner,category,2025-02,2025,64.0,7.0,0.22593250444049734,False
+KZ,toner pads,category,2025-02,2025,15.0,9.0,0.34049079754601225,False
+KZ,vitamin c,ingredient,2025-03,2025,65.0,7.0,0.2780095351609058,False
+RU,anua,brand,2026-08,2026,20.0,,0.9035757125101089,False
+RU,azelaic acid,ingredient,2026-08,2026,25.0,,0.8905788342734354,False
+RU,bakuchiol,ingredient,2026-09,2026,36.0,,0.9779789533359318,True
+RU,bb cream,category,2022-04,2022,,16.0,0.4947880542913121,False
+RU,beauty of joseon,brand,2026-06,2026,40.0,4.0,0.4711937968084262,False
+RU,centella,ingredient,2026-08,2026,77.0,,0.8451922150496194,False
+RU,ceramides,ingredient,2020-12,2020,,43.0,0.6372760207578576,False
+RU,cleansing foam,category,2026-08,2026,,,0.7692036249899752,False
+RU,cleansing oil,category,2024-02,2024,73.0,22.0,0.4358354357072963,False
+RU,collagen,ingredient,2022-02,2022,43.0,,0.6676060629141595,False
+RU,cosrx,brand,2024-02,2024,,,0.6580865146754028,False
+RU,cushion,category,2022-04,2022,39.0,15.0,0.3274423847156556,False
+RU,dr jart,brand,2022-02,2022,,27.0,0.25256017285563537,False
+RU,essence,category,2024-02,2024,66.0,,0.6004100571921873,False
+RU,eye patches,category,2023-02,2023,,15.0,0.36586944418669387,False
+RU,face cream,category,2022-04,2022,,27.0,0.6692764485203425,False
+RU,face serum,category,2022-02,2022,42.0,,0.80473535624525,False
+RU,galactomyces,ingredient,2020-05,2020,25.0,32.0,0.20155339805825243,False
+RU,ginseng,ingredient,2021-12,2021,,31.0,0.6440621898776051,False
+RU,heartleaf,ingredient,2026-07,2026,53.0,,0.6537055758612645,False
+RU,hyaluronic acid,ingredient,2022-02,2022,,17.0,0.4061008590518613,False
+RU,innisfree,brand,2019-02,2019,,65.0,0.39111318139471474,False
+RU,korean cosmetics,general,2021-02,2021,,29.0,0.31246387597032227,False
+RU,laneige,brand,2021-02,2021,30.0,17.0,0.5763550548112059,False
+RU,lip tint,category,2026-08,2026,,,0.7513997886262958,False
+RU,madecassoside,ingredient,2020-10,2020,19.0,3.0,0.2032795252982837,False
+RU,manyo,brand,2024-02,2024,41.0,15.0,0.23850017566916942,False
+RU,medicube,brand,2026-09,2026,12.0,,0.8979087497990498,True
+RU,missha,brand,2021-04,2021,,37.0,0.36769013360739977,False
+RU,mugwort,ingredient,2022-06,2022,39.0,42.0,0.4698899826288362,False
+RU,niacinamide,ingredient,2026-08,2026,33.0,,0.8141646663899367,False
+RU,panthenol,ingredient,2022-02,2022,,29.0,0.7011076266097284,False
+RU,pdrn,ingredient,2026-09,2026,13.0,,0.9711680157187706,True
+RU,peptides,ingredient,2026-09,2026,74.0,,0.9366539071982074,True
+RU,propolis,ingredient,2022-04,2022,,25.0,0.25437636761487964,False
+RU,retinol,ingredient,2026-09,2026,38.0,,0.9452480055497745,True
+RU,rice,ingredient,2022-03,2022,,18.0,0.6112027329485217,False
+RU,round lab,brand,2026-07,2026,32.0,,0.6473577339992411,False
+RU,salicylic acid,ingredient,2026-08,2026,43.0,,0.7412483269553415,False
+RU,sheet mask,category,2020-04,2020,16.0,2.0,0.27986738371842557,False
+RU,skin1004,brand,2026-07,2026,20.0,,0.6609684216955779,False
+RU,snail mucin,ingredient,2021-02,2021,,28.0,0.2496280701754386,False
+RU,some by mi,brand,2021-04,2021,27.0,40.0,0.34073267057061146,False
+RU,spicules,ingredient,2025-12,2025,14.0,,0.8028559308117575,False
+RU,sunscreen,category,2022-06,2022,5.0,2.0,0.1694088635463842,False
+RU,tea tree,ingredient,2022-02,2022,,28.0,0.2375387309713054,False
+RU,tirtir,brand,2025-11,2025,19.0,,0.6196448390677025,False
+RU,toner,category,2026-09,2026,86.0,,0.8693875306967708,True
+RU,toner pads,category,2026-08,2026,33.0,,0.8644336216878958,False
+RU,torriden,brand,2026-08,2026,32.0,,0.7875242091672046,False
+RU,tranexamic acid,ingredient,2026-08,2026,16.0,,0.735368156073002,False
+RU,vitamin c,ingredient,2026-08,2026,96.0,,0.8407890516411846,False
+KR,anua,brand,2026-10,2026,34.0,,1.0,True
+KR,azelaic acid,ingredient,2026-10,2026,12.0,,1.0,True
+KR,bakuchiol,ingredient,2022-03,2022,7.0,3.0,0.3463479580146764,False
+KR,beauty of joseon,brand,2025-08,2025,31.0,,0.75,False
+KR,centella,ingredient,2018-07,2018,,9.0,0.27713311346662206,False
+KR,ceramides,ingredient,2021-01,2021,29.0,11.0,0.29153930313992366,False
+KR,collagen,ingredient,2025-12,2025,100.0,8.0,0.3835676873110932,False
+KR,cosrx,brand,2026-03,2026,47.0,,0.7363636363636364,False
+KR,exosomes,ingredient,2023-03,2023,26.0,35.0,0.3022510335892695,False
+KR,galactomyces,ingredient,2016-09,2016,,1.0,0.057586747428846084,False
+KR,ginseng,ingredient,2024-08,2024,,4.0,0.15829953317517417,False
+KR,heartleaf,ingredient,2017-09,2017,,13.0,0.1398722703577775,False
+KR,hyaluronic acid,ingredient,2019-07,2019,3.0,2.0,0.20114120211040304,False
+KR,medicube,brand,2025-08,2025,42.0,,0.6639344262295083,False
+KR,missha,brand,2016-12,2016,,39.0,0.24342105263157895,False
+KR,mugwort,ingredient,2018-11,2018,5.0,9.0,0.08760690263870718,False
+KR,niacinamide,ingredient,2026-07,2026,42.0,,0.8363310862533027,False
+KR,panthenol,ingredient,2025-01,2025,52.0,,0.7965907276204424,False
+KR,pdrn,ingredient,2025-12,2025,24.0,5.0,0.48250592270428916,False
+KR,peptides,ingredient,2026-10,2026,63.0,,1.0,True
+KR,propolis,ingredient,2020-04,2020,,9.0,0.07462402436702836,False
+KR,retinol,ingredient,2025-02,2025,57.0,,0.6400281648254567,False
+KR,rice,ingredient,2025-12,2025,4.0,4.0,0.4509501797637391,False
+KR,round lab,brand,2026-04,2026,26.0,,0.551470588235294,False
+KR,salicylic acid,ingredient,2026-08,2026,,,0.8770225705283106,False
+KR,skin1004,brand,2026-03,2026,21.0,,0.9166666666666666,False
+KR,snail mucin,ingredient,2019-11,2019,,4.0,0.19101990980523428,False
+KR,spicules,ingredient,2024-02,2024,5.0,7.0,0.07623181896088073,False
+KR,tea tree,ingredient,2019-05,2019,,5.0,0.09775692092160103,False
+KR,torriden,brand,2026-04,2026,31.0,,0.8624999999999999,False
+KR,tranexamic acid,ingredient,2024-06,2024,7.0,3.0,0.46319560376526375,False
+KR,vitamin c,ingredient,2023-02,2023,80.0,20.0,0.5889821126568148,False
+WORLD,anua,brand,2026-05,2026,30.0,,0.8443708609271523,False
+WORLD,azelaic acid,ingredient,2026-05,2026,16.0,,0.8138297872340425,False
+WORLD,bakuchiol,ingredient,2026-04,2026,41.0,,0.6923076923076924,False
+WORLD,beauty of joseon,brand,2026-05,2026,30.0,,0.612,False
+WORLD,centella,ingredient,2026-04,2026,29.0,,0.6833333333333333,False
+WORLD,ceramides,ingredient,2026-04,2026,17.0,,0.5080645161290323,False
+WORLD,collagen,ingredient,2026-04,2026,19.0,,0.609375,False
+WORLD,cosrx,brand,2026-04,2026,52.0,,0.5551181102362205,False
+WORLD,exosomes,ingredient,2026-04,2026,11.0,5.0,0.5,False
+WORLD,galactomyces,ingredient,2020-04,2020,1.0,3.0,0.0,False
+WORLD,ginseng,ingredient,2025-09,2025,3.0,3.0,0.5,False
+WORLD,heartleaf,ingredient,2026-04,2026,35.0,,0.625,False
+WORLD,hyaluronic acid,ingredient,2026-04,2026,53.0,,0.5208333333333334,False
+WORLD,korean cosmetics,general,2026-04,2026,35.0,,0.5693430656934307,False
+WORLD,medicube,brand,2026-10,2026,21.0,,1.0,True
+WORLD,missha,brand,2026-04,2026,,,0.6041666666666666,False
+WORLD,mugwort,ingredient,2026-05,2026,111.0,,0.625,False
+WORLD,niacinamide,ingredient,2026-04,2026,42.0,,0.5307692307692308,False
+WORLD,panthenol,ingredient,2026-04,2026,51.0,,0.625,False
+WORLD,pdrn,ingredient,2026-10,2026,16.0,,1.0,True
+WORLD,peptides,ingredient,2026-05,2026,16.0,,0.6428571428571429,False
+WORLD,propolis,ingredient,2026-03,2026,1.0,3.0,0.0,False
+WORLD,retinol,ingredient,2026-04,2026,73.0,,0.6758241758241759,False
+WORLD,rice,ingredient,2026-04,2026,39.0,,0.5,False
+WORLD,round lab,brand,2026-05,2026,11.0,,0.6923076923076923,False
+WORLD,salicylic acid,ingredient,2026-05,2026,52.0,,0.5510204081632653,False
+WORLD,skin1004,brand,2026-04,2026,24.0,,0.6428571428571429,False
+WORLD,snail mucin,ingredient,2023-12,2023,18.0,17.0,0.375,False
+WORLD,spicules,ingredient,2026-04,2026,26.0,,0.625,False
+WORLD,tea tree,ingredient,2017-08,2017,,100.0,0.45652173913043476,False
+WORLD,torriden,brand,2026-04,2026,26.0,,0.8636363636363636,False
+WORLD,tranexamic acid,ingredient,2026-05,2026,53.0,,0.6315789473684211,False
+WORLD,vitamin c,ingredient,2026-03,2026,75.0,,0.6847826086956521,False

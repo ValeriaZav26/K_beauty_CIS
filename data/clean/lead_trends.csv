@@ -1,0 +1,6 @@
+pair,best_lag,r_train,r_test,share_r>0_test,terms
+KR→RU,15,0.13,-0.0,0.48,31
+KR→WORLD,2,0.16,-0.09,0.47,32
+RU→BY,0,0.62,0.32,0.75,48
+RU→KZ,0,0.51,-0.18,0.43,46
+WORLD→RU,14,0.12,0.18,0.61,32
