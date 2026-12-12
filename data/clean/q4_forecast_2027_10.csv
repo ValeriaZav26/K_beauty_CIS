@@ -1,147 +1,147 @@
 geo,group,term,stage,p_growth,slope12,ratio_peak,months_since_peak
-BY,ingredient,pdrn,growing,0.92,0.102,1.0,0.0
-BY,category,toner pads,growing,0.898,0.083,1.0,0.0
-BY,ingredient,madecassoside,growing,0.879,0.086,1.0,0.0
-BY,ingredient,azelaic acid,growing,0.874,0.034,0.956,1.0
-BY,brand,anua,at peak,0.863,0.079,0.894,3.0
-BY,brand,skin1004,growing,0.792,0.076,0.643,4.0
-BY,category,toner,growing,0.568,-0.013,0.867,9.0
-BY,brand,beauty of joseon,growing,0.493,0.079,0.397,5.0
-BY,ingredient,mugwort,fading,0.407,-0.019,0.224,24.0
-BY,ingredient,salicylic acid,fading,0.407,-0.016,0.656,13.0
-BY,brand,round lab,growing,0.32,0.027,0.701,3.0
-BY,ingredient,centella,growing,0.319,0.014,0.836,19.0
-BY,ingredient,heartleaf,growing,0.212,0.033,0.433,24.0
-BY,ingredient,peptides,fading,0.212,-0.021,0.699,5.0
+BY,ingredient,pdrn,growing,1.0,0.102,1.0,0.0
+BY,ingredient,azelaic acid,growing,0.923,0.034,0.956,1.0
+BY,category,toner pads,growing,0.891,0.083,1.0,0.0
+BY,ingredient,madecassoside,growing,0.867,0.086,1.0,0.0
+BY,brand,skin1004,growing,0.662,0.076,0.643,4.0
+BY,brand,anua,at peak,0.662,0.079,0.894,3.0
+BY,category,toner,growing,0.543,-0.013,0.867,9.0
+BY,ingredient,mugwort,fading,0.476,-0.019,0.224,24.0
+BY,ingredient,salicylic acid,fading,0.476,-0.016,0.656,13.0
+BY,brand,beauty of joseon,growing,0.356,0.079,0.397,5.0
+BY,ingredient,centella,growing,0.335,0.014,0.836,19.0
+BY,ingredient,bakuchiol,fading,0.236,-0.036,0.656,17.0
 BY,category,sunscreen,growing,0.212,0.11,0.121,24.0
-BY,ingredient,bakuchiol,fading,0.206,-0.036,0.656,17.0
-BY,ingredient,propolis,fading,0.206,-0.076,0.221,24.0
-BY,ingredient,niacinamide,fading,0.163,-0.013,0.663,19.0
-BY,ingredient,ginseng,fading,0.125,-0.047,0.204,24.0
-BY,category,bb cream,stable,0.124,0.008,0.443,24.0
-BY,ingredient,galactomyces,growing,0.124,0.011,0.064,24.0
-BY,ingredient,retinol,fading,0.124,-0.069,0.571,21.0
-BY,ingredient,rice,stable,0.124,-0.002,0.366,24.0
-BY,brand,innisfree,stable,0.078,-0.007,0.165,24.0
-BY,brand,laneige,fading,0.078,-0.06,0.31,24.0
-BY,brand,some by mi,stable,0.078,0.01,0.255,24.0
-BY,ingredient,spicules,fading,0.078,-0.026,0.714,11.0
-BY,ingredient,tea tree,fading,0.078,-0.036,0.146,24.0
-BY,brand,cosrx,stable,0.064,0.005,0.5,24.0
-BY,category,cleansing foam,fading,0.057,-0.013,0.515,24.0
-BY,brand,dr jart,fading,0.05,-0.058,0.142,24.0
-BY,ingredient,vitamin c,fading,0.05,-0.019,0.555,24.0
-BY,category,cushion,fading,0.015,-0.05,0.117,24.0
-BY,brand,manyo,fading,0.015,-0.037,0.188,24.0
-BY,category,sheet mask,fading,0.015,-0.043,0.135,24.0
-BY,ingredient,ceramides,fading,0.008,-0.045,0.369,24.0
-BY,category,cleansing oil,fading,0.008,-0.033,0.203,24.0
-BY,category,face cream,fading,0.008,-0.036,0.47,24.0
-BY,category,face serum,fading,0.008,-0.03,0.575,24.0
-BY,ingredient,collagen,fading,0.003,-0.043,0.411,24.0
-BY,category,essence,fading,0.003,-0.036,0.201,24.0
+BY,ingredient,heartleaf,growing,0.155,0.033,0.433,24.0
+BY,ingredient,peptides,fading,0.155,-0.021,0.699,5.0
+BY,brand,round lab,growing,0.155,0.027,0.701,3.0
+BY,ingredient,spicules,fading,0.155,-0.026,0.714,11.0
+BY,ingredient,galactomyces,growing,0.115,0.011,0.064,24.0
+BY,brand,innisfree,stable,0.115,-0.007,0.165,24.0
+BY,ingredient,ginseng,fading,0.095,-0.047,0.204,24.0
+BY,category,bb cream,stable,0.095,0.008,0.443,24.0
+BY,ingredient,propolis,fading,0.095,-0.076,0.221,24.0
+BY,ingredient,retinol,fading,0.093,-0.069,0.571,21.0
+BY,brand,dr jart,fading,0.061,-0.058,0.142,24.0
+BY,ingredient,rice,stable,0.061,-0.002,0.366,24.0
+BY,ingredient,tea tree,fading,0.061,-0.036,0.146,24.0
+BY,brand,some by mi,stable,0.061,0.01,0.255,24.0
+BY,brand,laneige,fading,0.042,-0.06,0.31,24.0
+BY,ingredient,niacinamide,fading,0.042,-0.013,0.663,19.0
+BY,brand,manyo,fading,0.028,-0.037,0.188,24.0
+BY,brand,cosrx,stable,0.026,0.005,0.5,24.0
+BY,category,sheet mask,fading,0.026,-0.043,0.135,24.0
+BY,category,essence,fading,0.014,-0.036,0.201,24.0
+BY,category,lip tint,fading,0.014,-0.034,0.461,24.0
+BY,ingredient,vitamin c,fading,0.014,-0.019,0.555,24.0
+BY,category,cleansing oil,fading,0.003,-0.033,0.203,24.0
+BY,ingredient,ceramides,fading,0.003,-0.045,0.369,24.0
+BY,category,cushion,fading,0.003,-0.05,0.117,24.0
 BY,category,eye patches,fading,0.003,-0.049,0.2,24.0
+BY,category,face cream,fading,0.003,-0.036,0.47,24.0
 BY,ingredient,hyaluronic acid,fading,0.003,-0.029,0.284,24.0
-BY,general,korean cosmetics,fading,0.003,-0.037,0.224,24.0
-BY,category,lip tint,fading,0.003,-0.034,0.461,24.0
-BY,brand,missha,fading,0.003,-0.014,0.338,24.0
-BY,ingredient,panthenol,fading,0.003,-0.03,0.47,24.0
-BY,ingredient,snail mucin,fading,0.003,-0.053,0.119,24.0
-KZ,ingredient,pdrn,growing,0.652,0.021,0.764,5.0
-KZ,brand,anua,growing,0.493,0.053,0.85,3.0
-KZ,ingredient,azelaic acid,fading,0.493,-0.016,0.584,7.0
-KZ,ingredient,salicylic acid,fading,0.458,-0.018,0.437,13.0
-KZ,brand,beauty of joseon,growing,0.416,0.029,0.242,15.0
-KZ,brand,skin1004,growing,0.416,0.046,0.53,4.0
-KZ,ingredient,galactomyces,fading,0.326,-0.134,0.073,23.0
-KZ,brand,round lab,fading,0.326,-0.02,0.279,14.0
-KZ,brand,cosrx,fading,0.319,-0.07,0.233,14.0
-KZ,ingredient,propolis,fading,0.319,-0.046,0.206,24.0
-KZ,ingredient,vitamin c,fading,0.319,-0.042,0.269,18.0
-KZ,ingredient,niacinamide,fading,0.259,-0.049,0.309,19.0
-KZ,ingredient,bakuchiol,fading,0.212,-0.051,0.389,19.0
+BY,category,cleansing foam,fading,0.003,-0.013,0.515,24.0
+BY,category,face serum,fading,0.003,-0.03,0.575,24.0
+BY,ingredient,collagen,fading,0.0,-0.043,0.411,24.0
+BY,general,korean cosmetics,fading,0.0,-0.037,0.224,24.0
+BY,brand,missha,fading,0.0,-0.014,0.338,24.0
+BY,ingredient,panthenol,fading,0.0,-0.03,0.47,24.0
+BY,ingredient,snail mucin,fading,0.0,-0.053,0.119,24.0
+KZ,ingredient,pdrn,growing,0.867,0.021,0.764,5.0
+KZ,ingredient,azelaic acid,fading,0.76,-0.016,0.584,7.0
+KZ,ingredient,salicylic acid,fading,0.76,-0.018,0.437,13.0
+KZ,ingredient,galactomyces,fading,0.476,-0.134,0.073,23.0
+KZ,brand,beauty of joseon,growing,0.389,0.029,0.242,15.0
+KZ,brand,cosrx,fading,0.389,-0.07,0.233,14.0
+KZ,ingredient,madecassoside,fading,0.389,-0.05,0.11,24.0
+KZ,brand,some by mi,fading,0.389,-0.089,0.105,24.0
+KZ,brand,anua,growing,0.389,0.053,0.85,3.0
+KZ,ingredient,vitamin c,fading,0.356,-0.042,0.269,18.0
+KZ,brand,innisfree,fading,0.356,-0.044,0.211,14.0
+KZ,ingredient,peptides,fading,0.356,-0.02,0.563,19.0
+KZ,brand,skin1004,growing,0.356,0.046,0.53,4.0
+KZ,ingredient,bakuchiol,fading,0.274,-0.051,0.389,19.0
+KZ,category,essence,fading,0.236,-0.096,0.233,19.0
+KZ,ingredient,spicules,fading,0.226,-0.065,0.495,19.0
+KZ,category,sunscreen,growing,0.226,0.049,0.12,24.0
+KZ,category,toner pads,fading,0.226,-0.06,0.321,19.0
 KZ,ingredient,centella,fading,0.212,-0.024,0.407,14.0
-KZ,ingredient,ginseng,fading,0.212,-0.094,0.219,24.0
-KZ,brand,innisfree,fading,0.212,-0.044,0.211,14.0
-KZ,ingredient,madecassoside,fading,0.212,-0.05,0.11,24.0
-KZ,ingredient,peptides,fading,0.212,-0.02,0.563,19.0
-KZ,brand,some by mi,fading,0.212,-0.089,0.105,24.0
-KZ,category,sunscreen,growing,0.212,0.049,0.12,24.0
-KZ,category,toner pads,fading,0.206,-0.06,0.321,19.0
-KZ,category,bb cream,fading,0.2,-0.051,0.27,19.0
-KZ,ingredient,tea tree,fading,0.2,-0.046,0.117,24.0
-KZ,category,cleansing foam,fading,0.168,-0.038,0.348,19.0
-KZ,ingredient,panthenol,fading,0.168,-0.063,0.462,18.0
-KZ,category,toner,fading,0.168,-0.078,0.223,19.0
-KZ,category,essence,fading,0.163,-0.096,0.233,19.0
-KZ,ingredient,rice,fading,0.125,-0.06,0.091,24.0
-KZ,category,cleansing oil,fading,0.124,-0.062,0.186,24.0
-KZ,ingredient,collagen,fading,0.124,-0.05,0.296,19.0
-KZ,category,cushion,fading,0.124,-0.048,0.163,24.0
-KZ,brand,dr jart,fading,0.124,-0.085,0.089,24.0
-KZ,category,face cream,fading,0.124,-0.052,0.376,19.0
-KZ,brand,laneige,fading,0.124,-0.102,0.329,24.0
-KZ,brand,manyo,fading,0.124,-0.1,0.155,24.0
-KZ,brand,missha,fading,0.124,-0.05,0.172,24.0
-KZ,ingredient,spicules,fading,0.124,-0.065,0.495,19.0
-KZ,category,eye patches,fading,0.106,-0.072,0.237,24.0
-KZ,category,face serum,fading,0.106,-0.064,0.302,19.0
-KZ,category,sheet mask,fading,0.106,-0.08,0.176,24.0
-KZ,ingredient,hyaluronic acid,fading,0.081,-0.085,0.162,24.0
-KZ,category,lip tint,fading,0.081,-0.073,0.325,18.0
-KZ,ingredient,snail mucin,fading,0.081,-0.112,0.176,24.0
-KZ,ingredient,ceramides,fading,0.078,-0.062,0.34,23.0
-KZ,ingredient,retinol,fading,0.078,-0.063,0.422,21.0
-KZ,general,korean cosmetics,fading,0.064,-0.042,0.134,24.0
+KZ,brand,dr jart,fading,0.212,-0.085,0.089,24.0
+KZ,category,toner,fading,0.212,-0.078,0.223,19.0
+KZ,category,bb cream,fading,0.163,-0.051,0.27,19.0
+KZ,ingredient,panthenol,fading,0.163,-0.063,0.462,18.0
+KZ,ingredient,propolis,fading,0.163,-0.046,0.206,24.0
+KZ,brand,laneige,fading,0.163,-0.102,0.329,24.0
+KZ,ingredient,ginseng,fading,0.163,-0.094,0.219,24.0
+KZ,ingredient,collagen,fading,0.155,-0.05,0.296,19.0
+KZ,brand,manyo,fading,0.155,-0.1,0.155,24.0
+KZ,brand,round lab,fading,0.155,-0.02,0.279,14.0
+KZ,ingredient,tea tree,fading,0.155,-0.046,0.117,24.0
+KZ,ingredient,rice,fading,0.138,-0.06,0.091,24.0
+KZ,ingredient,niacinamide,fading,0.115,-0.049,0.309,19.0
+KZ,category,cleansing foam,fading,0.095,-0.038,0.348,19.0
+KZ,category,cushion,fading,0.095,-0.048,0.163,24.0
+KZ,category,eye patches,fading,0.095,-0.072,0.237,24.0
+KZ,category,sheet mask,fading,0.095,-0.08,0.176,24.0
+KZ,category,cleansing oil,fading,0.067,-0.062,0.186,24.0
+KZ,ingredient,hyaluronic acid,fading,0.067,-0.085,0.162,24.0
+KZ,brand,missha,fading,0.061,-0.05,0.172,24.0
+KZ,ingredient,ceramides,fading,0.042,-0.062,0.34,23.0
+KZ,ingredient,snail mucin,fading,0.042,-0.112,0.176,24.0
+KZ,category,face cream,fading,0.032,-0.052,0.376,19.0
+KZ,category,face serum,fading,0.032,-0.064,0.302,19.0
+KZ,category,lip tint,fading,0.032,-0.073,0.325,18.0
+KZ,ingredient,retinol,fading,0.032,-0.063,0.422,21.0
+KZ,general,korean cosmetics,fading,0.026,-0.042,0.134,24.0
 RU,ingredient,azelaic acid,growing,1.0,0.064,0.999,1.0
-RU,brand,medicube,growing,0.968,0.089,1.0,0.0
-RU,brand,anua,growing,0.958,0.116,0.997,1.0
-RU,ingredient,pdrn,growing,0.958,0.071,1.0,0.0
-RU,brand,skin1004,growing,0.898,0.121,0.846,2.0
-RU,brand,torriden,at peak,0.895,0.066,0.896,1.0
-RU,ingredient,tranexamic acid,at peak,0.879,0.123,0.9,1.0
-RU,brand,round lab,growing,0.863,0.058,0.788,2.0
-RU,ingredient,bakuchiol,growing,0.792,0.023,1.0,0.0
-RU,brand,beauty of joseon,growing,0.792,0.048,0.628,3.0
-RU,ingredient,centella,growing,0.792,0.041,0.951,1.0
-RU,ingredient,niacinamide,growing,0.792,0.037,0.948,1.0
-RU,ingredient,peptides,growing,0.792,0.019,1.0,0.0
-RU,ingredient,salicylic acid,growing,0.792,0.054,0.92,1.0
-RU,category,toner,growing,0.792,0.017,1.0,0.0
-RU,ingredient,retinol,growing,0.679,-0.021,1.0,0.0
-RU,category,toner pads,growing,0.679,0.027,0.973,1.0
-RU,ingredient,vitamin c,growing,0.615,0.019,0.952,1.0
-RU,category,cleansing foam,growing,0.533,0.03,0.936,1.0
-RU,ingredient,heartleaf,growing,0.493,0.055,0.812,2.0
-RU,ingredient,ginseng,growing,0.407,0.012,0.682,24.0
-RU,brand,laneige,fading,0.407,-0.012,0.568,24.0
-RU,category,bb cream,growing,0.344,0.026,0.545,24.0
-RU,ingredient,madecassoside,stable,0.344,-0.004,0.192,24.0
-RU,category,face serum,growing,0.326,0.006,0.926,24.0
-RU,category,lip tint,at peak,0.326,-0.0,0.908,1.0
-RU,ingredient,spicules,fading,0.326,-0.024,0.833,9.0
-RU,brand,cosrx,growing,0.319,0.027,0.762,24.0
-RU,ingredient,panthenol,stable,0.319,0.005,0.824,24.0
-RU,category,sunscreen,growing,0.319,0.136,0.252,24.0
-RU,category,face cream,stable,0.278,0.004,0.738,24.0
+RU,brand,medicube,growing,1.0,0.089,1.0,0.0
+RU,ingredient,pdrn,growing,0.974,0.071,1.0,0.0
+RU,brand,anua,growing,0.915,0.116,0.997,1.0
+RU,brand,round lab,growing,0.905,0.058,0.788,2.0
+RU,brand,skin1004,growing,0.905,0.121,0.846,2.0
+RU,ingredient,niacinamide,growing,0.867,0.037,0.948,1.0
+RU,ingredient,peptides,growing,0.867,0.019,1.0,0.0
+RU,ingredient,salicylic acid,growing,0.834,0.054,0.92,1.0
+RU,ingredient,centella,growing,0.829,0.041,0.951,1.0
+RU,brand,torriden,at peak,0.829,0.066,0.896,1.0
+RU,ingredient,bakuchiol,growing,0.76,0.023,1.0,0.0
+RU,category,toner,growing,0.76,0.017,1.0,0.0
+RU,category,toner pads,growing,0.76,0.027,0.973,1.0
+RU,ingredient,vitamin c,growing,0.76,0.019,0.952,1.0
+RU,ingredient,tranexamic acid,at peak,0.76,0.123,0.9,1.0
+RU,brand,beauty of joseon,growing,0.662,0.048,0.628,3.0
+RU,ingredient,retinol,growing,0.662,-0.021,1.0,0.0
+RU,ingredient,madecassoside,stable,0.624,-0.004,0.192,24.0
+RU,category,cleansing foam,growing,0.543,0.03,0.936,1.0
+RU,ingredient,spicules,fading,0.476,-0.024,0.833,9.0
+RU,ingredient,ginseng,growing,0.476,0.012,0.682,24.0
+RU,category,bb cream,growing,0.389,0.026,0.545,24.0
+RU,ingredient,heartleaf,growing,0.389,0.055,0.812,2.0
+RU,brand,laneige,fading,0.389,-0.012,0.568,24.0
+RU,category,lip tint,at peak,0.389,-0.0,0.908,1.0
+RU,brand,tirtir,fading,0.356,-0.023,0.737,10.0
+RU,brand,cosrx,growing,0.335,0.027,0.762,24.0
+RU,category,face cream,stable,0.335,0.004,0.738,24.0
+RU,category,face serum,growing,0.335,0.006,0.926,24.0
+RU,category,sunscreen,growing,0.274,0.136,0.252,24.0
+RU,ingredient,panthenol,stable,0.212,0.005,0.824,24.0
 RU,ingredient,mugwort,growing,0.212,0.034,0.631,24.0
-RU,brand,tirtir,fading,0.212,-0.023,0.737,10.0
-RU,category,essence,fading,0.2,-0.016,0.713,24.0
-RU,brand,innisfree,growing,0.163,0.025,0.51,24.0
-RU,category,eye patches,fading,0.124,-0.014,0.421,24.0
-RU,ingredient,ceramides,fading,0.078,-0.018,0.668,24.0
-RU,ingredient,hyaluronic acid,stable,0.078,-0.003,0.451,24.0
-RU,ingredient,tea tree,stable,0.064,0.006,0.288,24.0
-RU,ingredient,collagen,stable,0.057,-0.003,0.728,24.0
-RU,brand,missha,stable,0.057,0.001,0.42,24.0
-RU,brand,some by mi,growing,0.057,0.021,0.419,24.0
-RU,category,cushion,stable,0.015,0.002,0.371,24.0
-RU,ingredient,galactomyces,growing,0.015,0.014,0.233,24.0
-RU,ingredient,propolis,fading,0.015,-0.011,0.297,24.0
-RU,ingredient,rice,stable,0.015,0.001,0.654,24.0
-RU,category,cleansing oil,stable,0.003,0.006,0.52,24.0
-RU,brand,dr jart,stable,0.003,-0.006,0.293,24.0
-RU,general,korean cosmetics,stable,0.003,0.003,0.355,24.0
-RU,brand,manyo,fading,0.003,-0.015,0.293,24.0
-RU,category,sheet mask,fading,0.003,-0.025,0.314,24.0
-RU,ingredient,snail mucin,fading,0.003,-0.017,0.275,24.0
+RU,category,essence,fading,0.163,-0.016,0.713,24.0
+RU,category,eye patches,fading,0.163,-0.014,0.421,24.0
+RU,brand,innisfree,growing,0.155,0.025,0.51,24.0
+RU,brand,some by mi,growing,0.095,0.021,0.419,24.0
+RU,ingredient,ceramides,fading,0.061,-0.018,0.668,24.0
+RU,category,cushion,stable,0.061,0.002,0.371,24.0
+RU,ingredient,hyaluronic acid,stable,0.061,-0.003,0.451,24.0
+RU,ingredient,collagen,stable,0.061,-0.003,0.728,24.0
+RU,category,sheet mask,fading,0.042,-0.025,0.314,24.0
+RU,category,cleansing oil,stable,0.032,0.006,0.52,24.0
+RU,ingredient,rice,stable,0.032,0.001,0.654,24.0
+RU,brand,manyo,fading,0.032,-0.015,0.293,24.0
+RU,brand,missha,stable,0.028,0.001,0.42,24.0
+RU,ingredient,tea tree,stable,0.028,0.006,0.288,24.0
+RU,brand,dr jart,stable,0.026,-0.006,0.293,24.0
+RU,ingredient,propolis,fading,0.026,-0.011,0.297,24.0
+RU,general,korean cosmetics,stable,0.014,0.003,0.355,24.0
+RU,ingredient,galactomyces,growing,0.003,0.014,0.233,24.0
+RU,ingredient,snail mucin,fading,0.0,-0.017,0.275,24.0
