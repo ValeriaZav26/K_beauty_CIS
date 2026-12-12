@@ -1,7 +1,7 @@
 slice,value,series,windows,share grew,AUC model,AUC baseline
-geo,BY,48,1056,0.197,0.887,0.789
-geo,KZ,46,1012,0.337,0.711,0.686
-geo,RU,52,1144,0.309,0.966,0.866
-group,brand,36,792,0.37,0.896,0.816
-group,category,39,858,0.141,0.83,0.753
-group,ingredient,68,1496,0.327,0.855,0.788
+geo,BY,48,1056,0.197,0.874,0.789
+geo,KZ,46,1012,0.337,0.712,0.686
+geo,RU,52,1144,0.309,0.961,0.866
+group,brand,36,792,0.37,0.897,0.816
+group,category,39,858,0.141,0.841,0.753
+group,ingredient,68,1496,0.327,0.852,0.788

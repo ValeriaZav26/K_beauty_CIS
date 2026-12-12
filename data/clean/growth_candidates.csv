@@ -1,19 +1,123 @@
 geo,term,term_en,group,stage_now,p_grow_12m
-BY,корейская косметика,korean cosmetics,general,fading,0.003
+BY,корейская косметика,korean cosmetics,general,fading,0.0
 KG,корейская косметика,korean cosmetics,general,,
-KZ,корейская косметика,korean cosmetics,general,fading,0.064
-RU,bb крем,bb cream,category,growing,0.344
-RU,гидрофильное масло,cleansing oil,category,stable,0.003
-RU,корейская косметика,korean cosmetics,general,stable,0.003
-RU,крем для лица,face cream,category,stable,0.278
-RU,кушон,cushion,category,stable,0.015
-RU,патчи для глаз,eye patches,category,fading,0.124
-RU,пенка для умывания,cleansing foam,category,growing,0.533
-RU,пэды для лица,toner pads,category,growing,0.679
-RU,солнцезащитный крем,sunscreen,category,growing,0.319
-RU,сыворотка для лица,face serum,category,growing,0.326
-RU,тинт для губ,lip tint,category,at peak,0.326
-RU,тканевая маска,sheet mask,category,fading,0.003
-RU,тонер для лица,toner,category,growing,0.792
-RU,эссенция для лица,essence,category,fading,0.2
+KZ,корейская косметика,korean cosmetics,general,fading,0.026
+RU,bb крем,bb cream,category,growing,0.389
+RU,гидрофильное масло,cleansing oil,category,stable,0.032
+RU,корейская косметика,korean cosmetics,general,stable,0.014
+RU,крем для лица,face cream,category,stable,0.335
+RU,кушон,cushion,category,stable,0.061
+RU,патчи для глаз,eye patches,category,fading,0.163
+RU,пенка для умывания,cleansing foam,category,growing,0.543
+RU,пэды для лица,toner pads,category,growing,0.76
+RU,солнцезащитный крем,sunscreen,category,growing,0.274
+RU,сыворотка для лица,face serum,category,growing,0.335
+RU,тинт для губ,lip tint,category,at peak,0.389
+RU,тканевая маска,sheet mask,category,fading,0.042
+RU,тонер для лица,toner,category,growing,0.76
+RU,эссенция для лица,essence,category,fading,0.163
 UZ,корейская косметика,korean cosmetics,general,,
+BY,pdrn,pdrn,ingredient,growing,1.0
+BY,azelaic acid,azelaic acid,ingredient,growing,0.923
+BY,madecassoside,madecassoside,ingredient,growing,0.867
+BY,skin1004,skin1004,brand,growing,0.662
+BY,anua,anua,brand,at peak,0.662
+BY,mugwort,mugwort,ingredient,fading,0.476
+BY,salicylic acid,salicylic acid,ingredient,fading,0.476
+BY,beauty of joseon,beauty of joseon,brand,growing,0.356
+BY,centella,centella,ingredient,growing,0.335
+BY,bakuchiol,bakuchiol,ingredient,fading,0.236
+BY,heartleaf,heartleaf,ingredient,growing,0.155
+BY,peptides,peptides,ingredient,fading,0.155
+BY,round lab,round lab,brand,growing,0.155
+BY,spicules,spicules,ingredient,fading,0.155
+BY,galactomyces,galactomyces,ingredient,growing,0.115
+BY,innisfree,innisfree,brand,stable,0.115
+BY,ginseng,ginseng,ingredient,fading,0.095
+BY,propolis,propolis,ingredient,fading,0.095
+BY,retinol,retinol,ingredient,fading,0.093
+BY,dr jart,dr jart,brand,fading,0.061
+BY,rice,rice,ingredient,stable,0.061
+BY,tea tree,tea tree,ingredient,fading,0.061
+BY,some by mi,some by mi,brand,stable,0.061
+BY,laneige,laneige,brand,fading,0.042
+BY,niacinamide,niacinamide,ingredient,fading,0.042
+BY,manyo,manyo,brand,fading,0.028
+BY,cosrx,cosrx,brand,stable,0.026
+BY,vitamin c,vitamin c,ingredient,fading,0.014
+BY,ceramides,ceramides,ingredient,fading,0.003
+BY,hyaluronic acid,hyaluronic acid,ingredient,fading,0.003
+BY,collagen,collagen,ingredient,fading,0.0
+BY,missha,missha,brand,fading,0.0
+BY,panthenol,panthenol,ingredient,fading,0.0
+BY,snail mucin,snail mucin,ingredient,fading,0.0
+KZ,pdrn,pdrn,ingredient,growing,0.867
+KZ,azelaic acid,azelaic acid,ingredient,fading,0.76
+KZ,salicylic acid,salicylic acid,ingredient,fading,0.76
+KZ,galactomyces,galactomyces,ingredient,fading,0.476
+KZ,beauty of joseon,beauty of joseon,brand,growing,0.389
+KZ,cosrx,cosrx,brand,fading,0.389
+KZ,madecassoside,madecassoside,ingredient,fading,0.389
+KZ,some by mi,some by mi,brand,fading,0.389
+KZ,anua,anua,brand,growing,0.389
+KZ,vitamin c,vitamin c,ingredient,fading,0.356
+KZ,innisfree,innisfree,brand,fading,0.356
+KZ,peptides,peptides,ingredient,fading,0.356
+KZ,skin1004,skin1004,brand,growing,0.356
+KZ,bakuchiol,bakuchiol,ingredient,fading,0.274
+KZ,spicules,spicules,ingredient,fading,0.226
+KZ,centella,centella,ingredient,fading,0.212
+KZ,dr jart,dr jart,brand,fading,0.212
+KZ,panthenol,panthenol,ingredient,fading,0.163
+KZ,propolis,propolis,ingredient,fading,0.163
+KZ,laneige,laneige,brand,fading,0.163
+KZ,ginseng,ginseng,ingredient,fading,0.163
+KZ,collagen,collagen,ingredient,fading,0.155
+KZ,manyo,manyo,brand,fading,0.155
+KZ,round lab,round lab,brand,fading,0.155
+KZ,tea tree,tea tree,ingredient,fading,0.155
+KZ,rice,rice,ingredient,fading,0.138
+KZ,niacinamide,niacinamide,ingredient,fading,0.115
+KZ,hyaluronic acid,hyaluronic acid,ingredient,fading,0.067
+KZ,missha,missha,brand,fading,0.061
+KZ,ceramides,ceramides,ingredient,fading,0.042
+KZ,snail mucin,snail mucin,ingredient,fading,0.042
+KZ,retinol,retinol,ingredient,fading,0.032
+RU,azelaic acid,azelaic acid,ingredient,growing,1.0
+RU,medicube,medicube,brand,growing,1.0
+RU,pdrn,pdrn,ingredient,growing,0.974
+RU,anua,anua,brand,growing,0.915
+RU,round lab,round lab,brand,growing,0.905
+RU,skin1004,skin1004,brand,growing,0.905
+RU,niacinamide,niacinamide,ingredient,growing,0.867
+RU,peptides,peptides,ingredient,growing,0.867
+RU,salicylic acid,salicylic acid,ingredient,growing,0.834
+RU,centella,centella,ingredient,growing,0.829
+RU,torriden,torriden,brand,at peak,0.829
+RU,bakuchiol,bakuchiol,ingredient,growing,0.76
+RU,vitamin c,vitamin c,ingredient,growing,0.76
+RU,tranexamic acid,tranexamic acid,ingredient,at peak,0.76
+RU,beauty of joseon,beauty of joseon,brand,growing,0.662
+RU,retinol,retinol,ingredient,growing,0.662
+RU,madecassoside,madecassoside,ingredient,stable,0.624
+RU,spicules,spicules,ingredient,fading,0.476
+RU,ginseng,ginseng,ingredient,growing,0.476
+RU,heartleaf,heartleaf,ingredient,growing,0.389
+RU,laneige,laneige,brand,fading,0.389
+RU,tirtir,tirtir,brand,fading,0.356
+RU,cosrx,cosrx,brand,growing,0.335
+RU,panthenol,panthenol,ingredient,stable,0.212
+RU,mugwort,mugwort,ingredient,growing,0.212
+RU,innisfree,innisfree,brand,growing,0.155
+RU,some by mi,some by mi,brand,growing,0.095
+RU,ceramides,ceramides,ingredient,fading,0.061
+RU,hyaluronic acid,hyaluronic acid,ingredient,stable,0.061
+RU,collagen,collagen,ingredient,stable,0.061
+RU,rice,rice,ingredient,stable,0.032
+RU,manyo,manyo,brand,fading,0.032
+RU,missha,missha,brand,stable,0.028
+RU,tea tree,tea tree,ingredient,stable,0.028
+RU,dr jart,dr jart,brand,stable,0.026
+RU,propolis,propolis,ingredient,fading,0.026
+RU,galactomyces,galactomyces,ingredient,growing,0.003
+RU,snail mucin,snail mucin,ingredient,fading,0.0

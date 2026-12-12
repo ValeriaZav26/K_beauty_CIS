@@ -1,6 +1,6 @@
 feature set,features,AUC test,PR-AUC test,AUC (series with world data)
-trend shape,6,0.861,0.733,0.86
-"+ season, country, group",18,0.87,0.76,0.871
-"+ context (group, K-beauty, exports)",21,0.861,0.733,0.86
-all except Korea and world,23,0.867,0.746,0.865
-all features,27,0.875,0.76,0.875
+trend shape,6,0.866,0.733,0.861
+"+ season, country, group",18,0.873,0.765,0.879
+"+ context (group, K-beauty, exports)",21,0.861,0.726,0.861
+all except Korea and world,23,0.866,0.733,0.866
+all features,27,0.872,0.745,0.871
